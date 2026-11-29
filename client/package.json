@@ -11,6 +11,8 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@vueuse/core": "^15.0.0",
+    "fast-levenshtein": "^3.0.0",
+    "levenshtein": "^1.0.5",
     "lucide-vue-next": "^1.0.0",
     "pinia": "^4.0.3",
     "tailwindcss": "^4.3.5",

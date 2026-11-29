@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "text": "Hello, how are you today?",
+    "translation": "مرحباً، كيف حالك اليوم؟"
+  },
+  {
+    "id": 2,
+    "text": "Beautiful morning for a walk.",
+    "translation": "صباح جميل للنزهة."
+  },
+  {
+    "id": 3,
+    "text": "Practice makes perfect.",
+    "translation": "الممارسة تؤدي إلى الإتقان."
+  },
+  {
+    "id": 4,
+    "text": "Consistency is the key to success.",
+    "translation": "الاستمرارية هي مفتاح النجاح."
+  }
+]

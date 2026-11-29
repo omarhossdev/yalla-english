@@ -49,6 +49,11 @@ const routes = [
     name: 'listen-page',
     component: () => import('@/views/listen/page.vue')
   },
+  {
+    path: '/speak/',
+    name: 'speak',
+    component: () => import('@/views/speak.vue')
+  },
   // 404 Page Not found
   { 
     path: '/:pathMatch(.*)*',
