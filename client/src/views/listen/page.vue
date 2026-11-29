@@ -264,7 +264,7 @@ function handleStorySpeak() {
               {{ qIdx + 1 }}. {{ q.text }}
             </p>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" dir="ltr">
               <button
                 type="button"
                 v-for="(choice, cIdx) in q.choices"
