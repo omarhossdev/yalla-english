@@ -13,11 +13,11 @@ import { RouterLink } from 'vue-router';
       <!-- Logo Only -->
       <RouterLink to="/" class="flex items-center">
         <img
-          class="h-13 sm:h-13 w-auto object-contain"
+          class="h-12 sm:h-12 w-auto object-contain"
           src="/logo.png"
           alt="يلا انجلش"
-          width="92"
-          height="92"
+          width="12"
+          height="12"
         />
       </RouterLink>
 
